@@ -1,0 +1,19 @@
+{
+  "name": "lolli-reminder-simple",
+  "version": "1.0.0",
+  "description": "Panel simple de mensualidades para Discord (CRUD + DM, sin avisos automáticos).",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "dayjs": "^1.11.13",
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5",
+    "sqlite3": "^5.1.7"
+  }
+}

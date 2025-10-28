@@ -1,0 +1,4 @@
+node_modules/
+.env
+mensualidades_simple.db
+npm-debug.log*
